@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0](https://github.com/jkneer/Rust-LabVIEW-Interop/compare/labview-interop-v0.4.2...labview-interop-v0.5.0) - 2026-01-06
+
+### Fixed
+
+- [**breaking**] Require Mut to Get Mutable UHandle
+
+### Other
+
+- Fix new lints
+
 ## [0.4.2](https://github.com/WiresmithTech/Rust-LabVIEW-Interop/compare/labview-interop-v0.4.1...labview-interop-v0.4.2) - 2025-05-14
 
 ### Fixed
